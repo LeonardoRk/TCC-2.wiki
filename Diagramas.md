@@ -16,12 +16,12 @@ Abaixo é possível ver cada pacote com suas respectivas classes dentro.
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/pacotes_componentes.png)
 ![Pacote dos componentes customizados](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/pacotes_componentes.png)  
   
-Dentro da pasta **src** apresentam-se duas classes que fazem ligações com outras classes do pacote, são elas a ** Service ** e a **Equacao** . Estas são mostradas abaixo: 
+Dentro da pasta **src** apresentam-se duas classes que fazem ligações com outras classes do pacote, são elas a **Service** e a **Equacao** . Estas são mostradas abaixo: 
 
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/classes_src.png)
 ![Classes na pasta src](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/classes_src.png) 
 
 ### Diagrama de classe do AprEnDO  
-Após mostrar o diagrama de pacotes e detalhar cada pacote o diagrama de classe inteiro se apresenta abaixo.
+Após mostrar o diagrama de pacotes e detalhar cada pacote o diagrama de classe inteiro se apresenta abaixo.  
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_classe.jpg)
 ![Diagrama de classe](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_classe.jpg)
