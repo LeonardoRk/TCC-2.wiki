@@ -1,4 +1,4 @@
-### Diagrama de pacotes do AprEnDO
+## Diagrama de pacotes do AprEnDO
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_pacote.jpg)
 ![Diagrama de pacote](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_pacote.jpg)
 
@@ -21,7 +21,7 @@ Abaixo é possível ver cada pacote com suas respectivas classes dentro.
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/classes_src.png)
 ![Classes na pasta src](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/classes_src.png) 
 
-### Diagrama de classe do AprEnDO  
+## Diagrama de classe do AprEnDO  
 Após mostrar o diagrama de pacotes e detalhar cada pacote o diagrama de classe inteiro se apresenta abaixo.  
 [Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_classe.jpg)
 ![Diagrama de classe](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_classe.jpg)
