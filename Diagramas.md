@@ -1,5 +1,4 @@
-## Diagrama de pacotes do AprEnDO
-[Clique na imagem para zoom](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_pacote.jpg)
+## Diagrama de pacotes do AprEnDO  
 ![Diagrama de pacote](https://raw.githubusercontent.com/wiki/LeonardoRk/TCC-2/image/diagrama_pacote.jpg)
 
 
